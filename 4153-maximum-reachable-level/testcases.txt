@@ -1,0 +1,7 @@
+Example 1:
+Input: x = 68, fastRate = 2, slowRate = 5, t = 9
+Output: 71
+
+Example 2:
+Input: x = 70, fastRate = 2, slowRate = 5, t = 12
+Output: 72
