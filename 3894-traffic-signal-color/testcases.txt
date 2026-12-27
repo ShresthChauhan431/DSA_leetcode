@@ -1,0 +1,7 @@
+Example 1:
+Input: timer = 60
+Output: "Red"
+
+Example 2:
+Input: timer = 5
+Output: "Invalid"
