@@ -1,7 +1,7 @@
 # 56. Merge Intervals
 
 **Difficulty:** Medium
-**Topics:** Array, Sorting
+**Topics:** Array, Sorting, Quicksort
 
 ## Problem Statement
 
@@ -9,7 +9,7 @@ Given an array of `intervals` where `intervals[i] = [starti, endi]`, merge all o
 
  
 
-**Example 1:**
+OriginalJava**Example 1:**
 
 ```
 **Input:** intervals = [[1,3],[2,6],[8,10],[15,18]]
