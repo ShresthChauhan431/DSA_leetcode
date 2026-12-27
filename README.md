@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **220** problems solved
+> **221** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (86)
+- [Array](#array) (87)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -30,7 +30,7 @@
 - [Divide and Conquer](#divide-and-conquer) (5)
 - [Doubly-Linked List](#doubly-linked-list) (2)
 - [DP on Trees](#dp-on-trees) (2)
-- [Dynamic Programming](#dynamic-programming) (38)
+- [Dynamic Programming](#dynamic-programming) (39)
 - [Enumeration](#enumeration) (7)
 - [Floyd–Warshall Algorithm](#floyd-warshall-algorithm) (2)
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
@@ -107,6 +107,7 @@
 | 55 | [Jump Game](./55-jump-game-ii/) | Medium | java |
 | 56 | [Merge Intervals](./56-merge-intervals/) | Medium | java |
 | 79 | [Word Search](./79-word-search/) | Medium | java |
+| 118 | [Pascal's Triangle](./118-pascals-triangle/) | Easy | java |
 | 128 | [Longest Consecutive Sequence](./128-longest-consecutive-sequence/) | Medium | java |
 | 136 | [Single Number](./136-subsets/) | Easy | java |
 | 204 | [Count Primes](./204-count-primes/) | Medium | cpp |
@@ -460,6 +461,7 @@
 | 55 | [Jump Game](./55-jump-game-ii/) | Medium | java |
 | 72 | [Edit Distance](./72-edit-distance/) | Medium | java |
 | 115 | [Distinct Subsequences](./115-distinct-subsequences/) | Hard | java |
+| 118 | [Pascal's Triangle](./118-pascals-triangle/) | Easy | java |
 | 124 | [Binary Tree Maximum Path Sum](./124-binary-tree-maximum-path-sum/) | Hard | java |
 | 136 | [Single Number](./136-counting-bits/) | Easy | java |
 | 377 | [Combination Sum IV](./377-combination-sum-iv/) | Medium | java |
@@ -1142,6 +1144,7 @@
 | 72 | [Edit Distance](./72-edit-distance/) | Medium | String, Dynamic Programming | java |
 | 79 | [Word Search](./79-word-search/) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | java |
 | 115 | [Distinct Subsequences](./115-distinct-subsequences/) | Hard | String, Dynamic Programming | java |
+| 118 | [Pascal's Triangle](./118-pascals-triangle/) | Easy | Array, Dynamic Programming | java |
 | 124 | [Binary Tree Maximum Path Sum](./124-binary-tree-maximum-path-sum/) | Hard | Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees | java |
 | 128 | [Longest Consecutive Sequence](./128-longest-consecutive-sequence/) | Medium | Array, Hash Table, Union-Find | java |
 | 136 | [Single Number](./136-binary-number-with-alternating-bits/) | Easy | Bit Manipulation | java |
