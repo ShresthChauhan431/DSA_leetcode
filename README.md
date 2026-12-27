@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **221** problems solved
+> **222** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (87)
+- [Array](#array) (88)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -69,7 +69,7 @@
 - [Sieve Theory](#sieve-theory) (1)
 - [Simulation](#simulation) (5)
 - [Sliding Window](#sliding-window) (9)
-- [Sorting](#sorting) (23)
+- [Sorting](#sorting) (24)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (12)
 - [String](#string) (44)
@@ -80,7 +80,7 @@
 - [Topological Sort](#topological-sort) (1)
 - [Treap](#treap) (2)
 - [Tree](#tree) (4)
-- [Two Pointers](#two-pointers) (9)
+- [Two Pointers](#two-pointers) (10)
 - [Union-Find](#union-find) (9)
 - [Z Algorithm](#z-algorithm) (2)
 - [Zero-Sum Game](#zero-sum-game) (1)
@@ -108,6 +108,7 @@
 | 55 | [Jump Game](./55-jump-game-ii/) | Medium | java |
 | 56 | [Merge Intervals](./56-merge-intervals/) | Medium | java |
 | 79 | [Word Search](./79-word-search/) | Medium | java |
+| 88 | [Merge Sorted Array](./88-merge-sorted-array/) | Easy | java |
 | 118 | [Pascal's Triangle](./118-pascals-triangle/) | Easy | java |
 | 128 | [Longest Consecutive Sequence](./128-longest-consecutive-sequence/) | Medium | java |
 | 136 | [Single Number](./136-subsets/) | Easy | java |
@@ -891,6 +892,7 @@
 | 15 | [3Sum](./15-3sum/) | Medium | java |
 | 49 | [Group Anagrams](./49-group-anagrams/) | Medium | java |
 | 56 | [Merge Intervals](./56-merge-intervals/) | Medium | java |
+| 88 | [Merge Sorted Array](./88-merge-sorted-array/) | Easy | java |
 | 136 | [Single Number](./136-find-the-difference/) | Easy | java |
 | 218 | [The Skyline Problem](./218-the-skyline-problem/) | Hard | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
@@ -1036,6 +1038,7 @@
 |---|-------|------------|----------|
 | 5 | [Longest Palindromic Substring](./5-longest-palindromic-substring/) | Medium | java |
 | 15 | [3Sum](./15-3sum/) | Medium | java |
+| 88 | [Merge Sorted Array](./88-merge-sorted-array/) | Easy | java |
 | 202 | [Happy Number](./202-happy-number/) | Easy | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
@@ -1150,6 +1153,7 @@
 | 56 | [Merge Intervals](./56-merge-intervals/) | Medium | Array, Sorting, Quicksort | java |
 | 72 | [Edit Distance](./72-edit-distance/) | Medium | String, Dynamic Programming | java |
 | 79 | [Word Search](./79-word-search/) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | java |
+| 88 | [Merge Sorted Array](./88-merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | java |
 | 115 | [Distinct Subsequences](./115-distinct-subsequences/) | Hard | String, Dynamic Programming | java |
 | 118 | [Pascal's Triangle](./118-pascals-triangle/) | Easy | Array, Dynamic Programming | java |
 | 124 | [Binary Tree Maximum Path Sum](./124-binary-tree-maximum-path-sum/) | Hard | Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees | java |
