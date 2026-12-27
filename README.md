@@ -98,7 +98,7 @@
 
 | # | Title | Difficulty | Language |
 |---|-------|------------|----------|
-| 2 | [Add Two Numbers](./2-3sum/) | Medium | java |
+| 15 | [3Sum](./15-3sum/) | Medium | java |
 | 36 | [Valid Sudoku](./36-valid-sudoku/) | Medium | java |
 | 37 | [Sudoku Solver](./37-sudoku-solver/) | Hard | java |
 | 49 | [Group Anagrams](./49-group-anagrams/) | Medium | java |
@@ -881,7 +881,7 @@
 
 | # | Title | Difficulty | Language |
 |---|-------|------------|----------|
-| 2 | [Add Two Numbers](./2-3sum/) | Medium | java |
+| 15 | [3Sum](./15-3sum/) | Medium | java |
 | 49 | [Group Anagrams](./49-group-anagrams/) | Medium | java |
 | 56 | [Merge Intervals](./56-merge-intervals/) | Medium | java |
 | 136 | [Single Number](./136-find-the-difference/) | Easy | java |
@@ -1027,8 +1027,8 @@
 
 | # | Title | Difficulty | Language |
 |---|-------|------------|----------|
-| 2 | [Add Two Numbers](./2-3sum/) | Medium | java |
 | 5 | [Longest Palindromic Substring](./5-longest-palindromic-substring/) | Medium | java |
+| 15 | [3Sum](./15-3sum/) | Medium | java |
 | 202 | [Happy Number](./202-happy-number/) | Easy | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
@@ -1125,11 +1125,11 @@
 
 | # | Title | Difficulty | Topics | Language |
 |---|-------|------------|--------|----------|
-| 2 | [Add Two Numbers](./2-3sum/) | Medium | Array, Two Pointers, Sorting | java |
 | 3 | [Longest Substring Without Repeating Characters](./3-longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | java |
 | 5 | [Longest Palindromic Substring](./5-longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | java |
 | 5 | [Longest Palindromic Substring](./5-minimum-insertion-steps-to-make-a-string-palindrome/) | Medium | String, Dynamic Programming | java |
 | 5 | [Longest Palindromic Substring](./5-palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | java |
+| 15 | [3Sum](./15-3sum/) | Medium | Array, Two Pointers, Sorting | java |
 | 20 | [Valid Parentheses](./20-valid-parentheses/) | Easy | String, Stack, Bracket Sequences | java |
 | 22 | [Generate Parentheses](./22-generate-parentheses/) | Medium | String, Dynamic Programming, Backtracking, Bracket Sequences | java |
 | 32 | [Longest Valid Parentheses](./32-longest-valid-parentheses/) | Hard | String, Dynamic Programming, Stack, Bracket Sequences | java |
