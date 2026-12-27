@@ -1,0 +1,11 @@
+Example 1:
+Input: s = "abc", t = "bac"
+Output: 2
+
+Example 2:
+Input: s = "aab", t = "aba"
+Output: 2
+
+Example 3:
+Input: s = "abba", t = "baab"
+Output: 4
