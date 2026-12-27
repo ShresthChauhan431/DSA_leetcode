@@ -58,6 +58,7 @@
 - [Prim's Algorithm](#prim-s-algorithm) (1)
 - [Primality Test](#primality-test) (1)
 - [Prime Number Sieve](#prime-number-sieve) (1)
+- [Quicksort](#quicksort) (1)
 - [Randomized](#randomized) (2)
 - [Recursion](#recursion) (3)
 - [Rejection Sampling](#rejection-sampling) (1)
@@ -793,6 +794,12 @@
 |---|-------|------------|----------|
 | 204 | [Count Primes](./204-count-primes/) | Medium | cpp |
 
+## Quicksort
+
+| # | Title | Difficulty | Language |
+|---|-------|------------|----------|
+| 56 | [Merge Intervals](./56-merge-intervals/) | Medium | java |
+
 ## Randomized
 
 | # | Title | Difficulty | Language |
@@ -1140,7 +1147,7 @@
 | 52 | [N-Queens II](./52-n-queens-ii/) | Hard | Backtracking, Algorithm X | java |
 | 55 | [Jump Game](./55-jump-game/) | Medium | Array, Dynamic Programming, Greedy | java |
 | 55 | [Jump Game](./55-jump-game-ii/) | Medium | Array, Dynamic Programming, Greedy | java |
-| 56 | [Merge Intervals](./56-merge-intervals/) | Medium | Array, Sorting | java |
+| 56 | [Merge Intervals](./56-merge-intervals/) | Medium | Array, Sorting, Quicksort | java |
 | 72 | [Edit Distance](./72-edit-distance/) | Medium | String, Dynamic Programming | java |
 | 79 | [Word Search](./79-word-search/) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | java |
 | 115 | [Distinct Subsequences](./115-distinct-subsequences/) | Hard | String, Dynamic Programming | java |
