@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> **217** problems solved
+> **218** problems solved
 
 ## Topics
 
@@ -44,7 +44,7 @@
 - [Kruskal's Algorithm](#kruskal-s-algorithm) (1)
 - [Linked List](#linked-list) (4)
 - [Manacher](#manacher) (1)
-- [Math](#math) (30)
+- [Math](#math) (31)
 - [Matrix](#matrix) (11)
 - [Meet in the Middle](#meet-in-the-middle) (2)
 - [Memoization](#memoization) (1)
@@ -66,12 +66,12 @@
 - [Segment Tree](#segment-tree) (5)
 - [Shortest Path](#shortest-path) (5)
 - [Sieve Theory](#sieve-theory) (1)
-- [Simulation](#simulation) (4)
+- [Simulation](#simulation) (5)
 - [Sliding Window](#sliding-window) (9)
 - [Sorting](#sorting) (23)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (12)
-- [String](#string) (43)
+- [String](#string) (44)
 - [Suffix Array](#suffix-array) (1)
 - [Suffix Automaton](#suffix-automaton) (1)
 - [Suffix Tree](#suffix-tree) (1)
@@ -688,6 +688,7 @@
 | 3871 | [Count Commas in Range II](./3871-count-commas-in-range-ii/) | Medium | java |
 | 3875 | [Construct Uniform Parity Array I](./3875-construct-uniform-parity-array-i/) | Easy | java |
 | 3886 | [Sum of Sortable Integers](./3886-sum-of-sortable-integers/) | Hard | java |
+| 3894 | [Traffic Signal Color](./3894-traffic-signal-color/) | Easy | java |
 
 ## Matrix
 
@@ -858,6 +859,7 @@
 | 3069 | [Distribute Elements Into Two Arrays I](./3069-distribute-elements-into-two-arrays-i/) | Easy | java |
 | 3222 | [Find the Winning Player in Coin Game](./3222-find-the-winning-player-in-coin-game/) | Easy | java |
 | 3498 | [Reverse Degree of a String](./3498-reverse-degree-of-a-string/) | Easy | java |
+| 3894 | [Traffic Signal Color](./3894-traffic-signal-color/) | Easy | java |
 
 ## Sliding Window
 
@@ -971,6 +973,7 @@
 | 3498 | [Reverse Degree of a String](./3498-reverse-degree-of-a-string/) | Easy | java |
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i/) | Medium | java |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](./3720-lexicographically-smallest-permutation-greater-than-target/) | Medium | java |
+| 3894 | [Traffic Signal Color](./3894-traffic-signal-color/) | Easy | java |
 
 ## Suffix Array
 
@@ -1282,6 +1285,7 @@
 | 3871 | [Count Commas in Range II](./3871-count-commas-in-range-ii/) | Medium | Math | java |
 | 3875 | [Construct Uniform Parity Array I](./3875-construct-uniform-parity-array-i/) | Easy | Array, Math | java |
 | 3886 | [Sum of Sortable Integers](./3886-sum-of-sortable-integers/) | Hard | Array, Math, Sorting, Enumeration | java |
+| 3894 | [Traffic Signal Color](./3894-traffic-signal-color/) | Easy | Math, String, Simulation | java |
 | 3903 | [Smallest Stable Index I](./3903-smallest-stable-index-i/) | Easy | Array, Prefix Sum | java |
 | 3904 | [Smallest Stable Index II](./3904-smallest-stable-index-ii/) | Medium | Array, Prefix Sum | java |
 | 3942 | [Minimum Operations to Sort a Permutation](./3942-minimum-operations-to-sort-a-permutation/) | Medium | Array | java |
