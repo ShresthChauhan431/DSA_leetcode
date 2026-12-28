@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **222** problems solved
+> **223** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (88)
+- [Array](#array) (89)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -54,7 +54,7 @@
 - [Monotonic Stack](#monotonic-stack) (1)
 - [Number Theory](#number-theory) (1)
 - [Ordered Set](#ordered-set) (4)
-- [Prefix Sum](#prefix-sum) (10)
+- [Prefix Sum](#prefix-sum) (11)
 - [Prim's Algorithm](#prim-s-algorithm) (1)
 - [Primality Test](#primality-test) (1)
 - [Prime Number Sieve](#prime-number-sieve) (1)
@@ -187,6 +187,7 @@
 | 3903 | [Smallest Stable Index I](./3903-smallest-stable-index-i/) | Easy | java |
 | 3904 | [Smallest Stable Index II](./3904-smallest-stable-index-ii/) | Medium | java |
 | 3942 | [Minimum Operations to Sort a Permutation](./3942-minimum-operations-to-sort-a-permutation/) | Medium | java |
+| 3964 | [Minimum Lights to Illuminate a Road](./3964-minimum-lights-to-illuminate-a-road/) | Medium | java |
 
 ## Backtracking
 
@@ -776,6 +777,7 @@
 | 2911 | [Minimum Changes to Make K Semi-palindromes](./2911-number-of-sub-arrays-with-odd-sum/) | Hard | java |
 | 3903 | [Smallest Stable Index I](./3903-smallest-stable-index-i/) | Easy | java |
 | 3904 | [Smallest Stable Index II](./3904-smallest-stable-index-ii/) | Medium | java |
+| 3964 | [Minimum Lights to Illuminate a Road](./3964-minimum-lights-to-illuminate-a-road/) | Medium | java |
 
 ## Prim's Algorithm
 
@@ -1305,6 +1307,7 @@
 | 3903 | [Smallest Stable Index I](./3903-smallest-stable-index-i/) | Easy | Array, Prefix Sum | java |
 | 3904 | [Smallest Stable Index II](./3904-smallest-stable-index-ii/) | Medium | Array, Prefix Sum | java |
 | 3942 | [Minimum Operations to Sort a Permutation](./3942-minimum-operations-to-sort-a-permutation/) | Medium | Array | java |
+| 3964 | [Minimum Lights to Illuminate a Road](./3964-minimum-lights-to-illuminate-a-road/) | Medium | Array, Prefix Sum | java |
 | 4010 | [Maximize Pair Strength Using GCD](./4010-count-subarrays-with-even-odd-ratio-i/) | Easy | - | java |
 | 4010 | [Maximize Pair Strength Using GCD](./4010-maximize-pair-strength-using-gcd/) | Easy | - | java |
 | 4012 | [Count of Unfinished Tasks After Each Shift](./4012-count-of-unfinished-tasks-after-each-shift/) | Medium | - | java |
