@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> **223** problems solved
+> **224** problems solved
 
 ## Topics
 
@@ -30,7 +30,7 @@
 - [Divide and Conquer](#divide-and-conquer) (5)
 - [Doubly-Linked List](#doubly-linked-list) (2)
 - [DP on Trees](#dp-on-trees) (2)
-- [Dynamic Programming](#dynamic-programming) (39)
+- [Dynamic Programming](#dynamic-programming) (40)
 - [Enumeration](#enumeration) (7)
 - [Floyd–Warshall Algorithm](#floyd-warshall-algorithm) (2)
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
@@ -72,7 +72,7 @@
 - [Sorting](#sorting) (24)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (12)
-- [String](#string) (44)
+- [String](#string) (45)
 - [Suffix Array](#suffix-array) (1)
 - [Suffix Automaton](#suffix-automaton) (1)
 - [Suffix Tree](#suffix-tree) (1)
@@ -80,7 +80,7 @@
 - [Topological Sort](#topological-sort) (1)
 - [Treap](#treap) (2)
 - [Tree](#tree) (4)
-- [Two Pointers](#two-pointers) (10)
+- [Two Pointers](#two-pointers) (11)
 - [Union-Find](#union-find) (9)
 - [Z Algorithm](#z-algorithm) (2)
 - [Zero-Sum Game](#zero-sum-game) (1)
@@ -477,6 +477,7 @@
 | 712 | [Minimum ASCII Delete Sum for Two Strings](./712-minimum-ascii-delete-sum-for-two-strings/) | Medium | java |
 | 740 | [Delete and Earn](./740-delete-and-earn/) | Medium | java |
 | 787 | [Cheapest Flights Within K Stops](./787-cheapest-flights-within-k-stops/) | Medium | java |
+| 838 | [Push Dominoes](./838-push-dominoes/) | Medium | java |
 | 875 | [Koko Eating Bananas](./875-split-array-largest-sum/) | Medium | java |
 | 877 | [Stone Game](./877-stone-game/) | Medium | java |
 | 983 | [Minimum Cost For Tickets](./983-minimum-cost-for-tickets/) | Medium | java |
@@ -961,6 +962,7 @@
 | 678 | [Valid Parenthesis String](./678-valid-parenthesis-string/) | Medium | java |
 | 712 | [Minimum ASCII Delete Sum for Two Strings](./712-minimum-ascii-delete-sum-for-two-strings/) | Medium | java |
 | 784 | [Letter Case Permutation](./784-letter-case-permutation/) | Medium | java |
+| 838 | [Push Dominoes](./838-push-dominoes/) | Medium | java |
 | 856 | [Score of Parentheses](./856-score-of-parentheses/) | Medium | java |
 | 1044 | [Longest Duplicate Substring](./1044-longest-duplicate-substring/) | Hard | java |
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
@@ -1043,6 +1045,7 @@
 | 88 | [Merge Sorted Array](./88-merge-sorted-array/) | Easy | java |
 | 202 | [Happy Number](./202-happy-number/) | Easy | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
+| 838 | [Push Dominoes](./838-push-dominoes/) | Medium | java |
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
 | 1755 | [Closest Subsequence Sum](./1755-closest-subsequence-sum/) | Hard | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-partition-array-into-two-arrays-to-minimize-sum-difference/) | Medium | java |
@@ -1208,6 +1211,7 @@
 | 787 | [Cheapest Flights Within K Stops](./787-cheapest-flights-within-k-stops/) | Medium | Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path | java |
 | 835 | [Image Overlap](./835-image-overlap/) | Medium | Array, Matrix | java |
 | 836 | [Rectangle Overlap](./836-rectangle-overlap/) | Easy | Math, Geometry | cpp |
+| 838 | [Push Dominoes](./838-push-dominoes/) | Medium | Two Pointers, String, Dynamic Programming | java |
 | 856 | [Score of Parentheses](./856-score-of-parentheses/) | Medium | String, Stack, Bracket Sequences | java |
 | 875 | [Koko Eating Bananas](./875-split-array-largest-sum/) | Medium | Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum | java |
 | 877 | [Stone Game](./877-stone-game/) | Medium | Array, Math, Dynamic Programming, Minimax, Game Theory, Zero-Sum Game | java |
