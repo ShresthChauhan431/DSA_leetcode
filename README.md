@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **224** problems solved
+> **225** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (89)
+- [Array](#array) (90)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -19,7 +19,7 @@
 - [Bracket Sequences](#bracket-sequences) (12)
 - [Breadth-First Search](#breadth-first-search) (14)
 - [Bridge (Graph)](#bridge-graph) (1)
-- [Counting](#counting) (5)
+- [Counting](#counting) (6)
 - [Counting Sort](#counting-sort) (1)
 - [Dancing Links](#dancing-links) (1)
 - [Data Stream](#data-stream) (1)
@@ -39,7 +39,7 @@
 - [Graph Theory](#graph-theory) (13)
 - [Greedy](#greedy) (17)
 - [Hash Function](#hash-function) (2)
-- [Hash Table](#hash-table) (35)
+- [Hash Table](#hash-table) (36)
 - [Heap (Priority Queue)](#heap-priority-queue) (9)
 - [Kruskal's Algorithm](#kruskal-s-algorithm) (1)
 - [Linked List](#linked-list) (4)
@@ -72,7 +72,7 @@
 - [Sorting](#sorting) (24)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (12)
-- [String](#string) (45)
+- [String](#string) (46)
 - [Suffix Array](#suffix-array) (1)
 - [Suffix Automaton](#suffix-automaton) (1)
 - [Suffix Tree](#suffix-tree) (1)
@@ -172,6 +172,7 @@
 | 3158 | [Find the XOR of Numbers Which Appear Twice](./3158-find-the-xor-of-numbers-which-appear-twice/) | Easy | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | java |
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | java |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](./3550-smallest-index-with-digit-sum-equal-to-index/) | Easy | java |
 | 3568 | [Minimum Moves to Clean the Classroom](./3568-minimum-moves-to-clean-the-classroom/) | Medium | java |
 | 3619 | [Count Islands With Total Value Divisible by K](./3619-count-islands-with-total-value-divisible-by-k/) | Medium | java |
@@ -360,6 +361,7 @@
 | 2423 | [Remove Letter To Equalize Frequency](./2423-remove-letter-to-equalize-frequency/) | Easy | java |
 | 3016 | [Minimum Number of Pushes to Type Word II](./3016-minimum-number-of-pushes-to-type-word-ii/) | Medium | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | java |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](./3720-lexicographically-smallest-permutation-greater-than-target/) | Medium | java |
 
 ## Counting Sort
@@ -620,6 +622,7 @@
 | 3158 | [Find the XOR of Numbers Which Appear Twice](./3158-find-the-xor-of-numbers-which-appear-twice/) | Easy | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | java |
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | java |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
 | 3568 | [Minimum Moves to Clean the Classroom](./3568-minimum-moves-to-clean-the-classroom/) | Medium | java |
 | 3718 | [Smallest Missing Multiple of K](./3718-smallest-missing-multiple-of-k/) | Easy | java |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](./3720-lexicographically-smallest-permutation-greater-than-target/) | Medium | java |
@@ -987,6 +990,7 @@
 | 3090 | [Maximum Length Substring With Two Occurrences](./3090-maximum-length-substring-with-two-occurrences/) | Easy | java |
 | 3498 | [Reverse Degree of a String](./3498-reverse-degree-of-a-string/) | Easy | java |
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i/) | Medium | java |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](./3720-lexicographically-smallest-permutation-greater-than-target/) | Medium | java |
 | 3894 | [Traffic Signal Color](./3894-traffic-signal-color/) | Easy | java |
 
@@ -1289,6 +1293,7 @@
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | Array, Hash Table, Recursion, Enumeration | java |
 | 3498 | [Reverse Degree of a String](./3498-reverse-degree-of-a-string/) | Easy | String, Simulation | java |
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i/) | Medium | String, Sorting, Counting Sort | java |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | Array, Hash Table, String, Counting | java |
 | 3536 | [Maximum Product of Two Digits](./3536-maximum-product-of-two-digits/) | Easy | Math, Sorting | java |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](./3550-smallest-index-with-digit-sum-equal-to-index/) | Easy | Array, Math | java |
 | 3568 | [Minimum Moves to Clean the Classroom](./3568-minimum-moves-to-clean-the-classroom/) | Medium | Array, Hash Table, Bit Manipulation, Breadth-First Search, Matrix | java |
