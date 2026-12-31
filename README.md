@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **227** problems solved
+> **228** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (91)
+- [Array](#array) (92)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -31,7 +31,7 @@
 - [Doubly-Linked List](#doubly-linked-list) (2)
 - [DP on Trees](#dp-on-trees) (2)
 - [Dynamic Programming](#dynamic-programming) (41)
-- [Enumeration](#enumeration) (7)
+- [Enumeration](#enumeration) (8)
 - [Floyd–Warshall Algorithm](#floyd-warshall-algorithm) (2)
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
 - [Game Theory](#game-theory) (4)
@@ -183,6 +183,7 @@
 | 3727 | [Maximum Alternating Sum of Squares](./3727-maximum-alternating-sum-of-squares/) | Medium | java |
 | 3731 | [Find Missing Elements](./3731-find-missing-elements/) | Easy | java |
 | 3736 | [Minimum Moves to Equal Array Elements III](./3736-minimum-moves-to-equal-array-elements-iii/) | Easy | java |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | java |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | java |
 | 3875 | [Construct Uniform Parity Array I](./3875-construct-uniform-parity-array-i/) | Easy | java |
 | 3886 | [Sum of Sortable Integers](./3886-sum-of-sortable-integers/) | Hard | java |
@@ -510,6 +511,7 @@
 | 3345 | [Smallest Divisible Digit Product I](./3345-smallest-divisible-digit-product-i/) | Easy | java |
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | java |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](./3720-lexicographically-smallest-permutation-greater-than-target/) | Medium | java |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | java |
 | 3886 | [Sum of Sortable Integers](./3886-sum-of-sortable-integers/) | Hard | java |
 
 ## Floyd–Warshall Algorithm
@@ -1312,6 +1314,7 @@
 | 3727 | [Maximum Alternating Sum of Squares](./3727-maximum-alternating-sum-of-squares/) | Medium | Array, Greedy, Sorting | java |
 | 3731 | [Find Missing Elements](./3731-find-missing-elements/) | Easy | Array, Hash Table, Sorting | java |
 | 3736 | [Minimum Moves to Equal Array Elements III](./3736-minimum-moves-to-equal-array-elements-iii/) | Easy | Array, Math | java |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Array, Enumeration | java |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | Array, Dynamic Programming | java |
 | 3870 | [Count Commas in Range](./3870-count-commas-in-range/) | Easy | Math | java |
 | 3871 | [Count Commas in Range II](./3871-count-commas-in-range-ii/) | Medium | Math | java |
