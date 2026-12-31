@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> **226** problems solved
+> **227** problems solved
 
 ## Topics
 
@@ -36,7 +36,7 @@
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
 - [Game Theory](#game-theory) (4)
 - [Geometry](#geometry) (3)
-- [Graph Theory](#graph-theory) (13)
+- [Graph Theory](#graph-theory) (14)
 - [Greedy](#greedy) (17)
 - [Hash Function](#hash-function) (2)
 - [Hash Table](#hash-table) (36)
@@ -556,6 +556,7 @@
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](./1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium | java |
 | 1584 | [Min Cost to Connect All Points](./1584-min-cost-to-connect-all-points/) | Medium | java |
 | 1584 | [Min Cost to Connect All Points](./1584-redundant-connection/) | Medium | java |
+| 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph/) | Easy | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium | java |
 | 2642 | [Design Graph With Shortest Path Calculator](./2642-design-graph-with-shortest-path-calculator/) | Hard | java |
 | 3310 | [Remove Methods From Project](./3310-remove-methods-from-project/) | Medium | java |
@@ -1250,6 +1251,7 @@
 | 1683 | [Invalid Tweets](./1683-invalid-tweets/) | Easy | Database | mysql |
 | 1685 | [Sum of Absolute Differences in a Sorted Array](./1685-sum-of-absolute-differences-in-a-sorted-array/) | Medium | Array, Math, Prefix Sum | java |
 | 1755 | [Closest Subsequence Sum](./1755-closest-subsequence-sum/) | Hard | Array, Two Pointers, Dynamic Programming, Bit Manipulation, Meet in the Middle, Sorting, Bitmask | java |
+| 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph/) | Easy | Graph Theory | java |
 | 1796 | [Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/) | Easy | Hash Table, String | java |
 | 1807 | [Evaluate the Bracket Pairs of a String](./1807-evaluate-the-bracket-pairs-of-a-string/) | Medium | Array, Hash Table, String | java |
 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](./1986-minimum-number-of-work-sessions-to-finish-the-tasks/) | Medium | Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask | java |
