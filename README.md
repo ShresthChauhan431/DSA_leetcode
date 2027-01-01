@@ -1,16 +1,16 @@
 # LeetCode Solutions
 
-> **229** problems solved
+> **230** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (92)
+- [Array](#array) (93)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
 - [Binary Indexed Tree](#binary-indexed-tree) (4)
-- [Binary Search](#binary-search) (7)
+- [Binary Search](#binary-search) (8)
 - [Binary Tree](#binary-tree) (4)
 - [Bit Manipulation](#bit-manipulation) (30)
 - [Bitmask](#bitmask) (6)
@@ -19,7 +19,7 @@
 - [Bracket Sequences](#bracket-sequences) (12)
 - [Breadth-First Search](#breadth-first-search) (14)
 - [Bridge (Graph)](#bridge-graph) (1)
-- [Counting](#counting) (6)
+- [Counting](#counting) (7)
 - [Counting Sort](#counting-sort) (1)
 - [Dancing Links](#dancing-links) (1)
 - [Data Stream](#data-stream) (1)
@@ -30,7 +30,7 @@
 - [Divide and Conquer](#divide-and-conquer) (5)
 - [Doubly-Linked List](#doubly-linked-list) (2)
 - [DP on Trees](#dp-on-trees) (2)
-- [Dynamic Programming](#dynamic-programming) (41)
+- [Dynamic Programming](#dynamic-programming) (42)
 - [Enumeration](#enumeration) (8)
 - [Floyd–Warshall Algorithm](#floyd-warshall-algorithm) (2)
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
@@ -39,7 +39,7 @@
 - [Graph Theory](#graph-theory) (14)
 - [Greedy](#greedy) (17)
 - [Hash Function](#hash-function) (2)
-- [Hash Table](#hash-table) (36)
+- [Hash Table](#hash-table) (37)
 - [Heap (Priority Queue)](#heap-priority-queue) (9)
 - [Interactive](#interactive) (1)
 - [Kruskal's Algorithm](#kruskal-s-algorithm) (1)
@@ -70,7 +70,7 @@
 - [Sieve Theory](#sieve-theory) (1)
 - [Simulation](#simulation) (5)
 - [Sliding Window](#sliding-window) (9)
-- [Sorting](#sorting) (24)
+- [Sorting](#sorting) (25)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (12)
 - [String](#string) (46)
@@ -81,7 +81,7 @@
 - [Topological Sort](#topological-sort) (1)
 - [Treap](#treap) (2)
 - [Tree](#tree) (4)
-- [Two Pointers](#two-pointers) (11)
+- [Two Pointers](#two-pointers) (12)
 - [Union-Find](#union-find) (9)
 - [Z Algorithm](#z-algorithm) (2)
 - [Zero-Sum Game](#zero-sum-game) (1)
@@ -171,6 +171,7 @@
 | 3107 | [Minimum Operations to Make Median of Array Equal to K](./3107-minimum-operations-to-make-median-of-array-equal-to-k/) | Medium | java |
 | 3148 | [Maximum Difference Score in a Grid](./3148-maximum-difference-score-in-a-grid/) | Medium | java |
 | 3158 | [Find the XOR of Numbers Which Appear Twice](./3158-find-the-xor-of-numbers-which-appear-twice/) | Easy | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | java |
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | java |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
@@ -246,6 +247,7 @@
 | 1658 | [Minimum Operations to Reduce X to Zero](./1658-minimum-operations-to-reduce-x-to-zero/) | Medium | java |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/) | Easy | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-partition-array-into-two-arrays-to-minimize-sum-difference/) | Medium | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 
 ## Binary Tree
 
@@ -364,6 +366,7 @@
 | 992 | [Subarrays with K Different Integers](./992-subarrays-with-k-different-integers/) | Hard | java |
 | 2423 | [Remove Letter To Equalize Frequency](./2423-remove-letter-to-equalize-frequency/) | Easy | java |
 | 3016 | [Minimum Number of Pushes to Type Word II](./3016-minimum-number-of-pushes-to-type-word-ii/) | Medium | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | java |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](./3720-lexicographically-smallest-permutation-greater-than-target/) | Medium | java |
@@ -501,6 +504,7 @@
 | 2770 | [Maximum Number of Jumps to Reach the Last Index](./2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium | java |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](./2911-number-of-sub-arrays-with-odd-sum/) | Hard | java |
 | 3148 | [Maximum Difference Score in a Grid](./3148-maximum-difference-score-in-a-grid/) | Medium | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | java |
 
 ## Enumeration
@@ -627,6 +631,7 @@
 | 3016 | [Minimum Number of Pushes to Type Word II](./3016-minimum-number-of-pushes-to-type-word-ii/) | Medium | java |
 | 3090 | [Maximum Length Substring With Two Occurrences](./3090-maximum-length-substring-with-two-occurrences/) | Easy | java |
 | 3158 | [Find the XOR of Numbers Which Appear Twice](./3158-find-the-xor-of-numbers-which-appear-twice/) | Easy | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | java |
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | java |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-kth-distinct-string-in-an-array/) | Hard | java |
@@ -927,6 +932,7 @@
 | 2948 | [Make Lexicographically Smallest Array by Swapping Elements](./2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium | java |
 | 3016 | [Minimum Number of Pushes to Type Word II](./3016-minimum-number-of-pushes-to-type-word-ii/) | Medium | java |
 | 3107 | [Minimum Operations to Make Median of Array Equal to K](./3107-minimum-operations-to-make-median-of-array-equal-to-k/) | Medium | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i/) | Medium | java |
 | 3536 | [Maximum Product of Two Digits](./3536-maximum-product-of-two-digits/) | Easy | java |
 | 3727 | [Maximum Alternating Sum of Squares](./3727-maximum-alternating-sum-of-squares/) | Medium | java |
@@ -1068,6 +1074,7 @@
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-partition-array-into-two-arrays-to-minimize-sum-difference/) | Medium | java |
 | 2591 | [Distribute Money to Maximum Children](./2591-container-with-most-water/) | Easy | java |
 | 2591 | [Distribute Money to Maximum Children](./2591-trapping-rain-water/) | Easy | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | java |
 
 ## Union-Find
 
@@ -1301,6 +1308,7 @@
 | 3107 | [Minimum Operations to Make Median of Array Equal to K](./3107-minimum-operations-to-make-median-of-array-equal-to-k/) | Medium | Array, Greedy, Sorting | java |
 | 3148 | [Maximum Difference Score in a Grid](./3148-maximum-difference-score-in-a-grid/) | Medium | Array, Dynamic Programming, Matrix | java |
 | 3158 | [Find the XOR of Numbers Which Appear Twice](./3158-find-the-xor-of-numbers-which-appear-twice/) | Easy | Array, Hash Table, Bit Manipulation | java |
+| 3186 | [Maximum Total Damage With Spell Casting](./3186-maximum-total-damage-with-spell-casting/) | Medium | Array, Hash Table, Two Pointers, Binary Search, Dynamic Programming, Sorting, Counting | java |
 | 3222 | [Find the Winning Player in Coin Game](./3222-find-the-winning-player-in-coin-game/) | Easy | Math, Simulation, Game Theory | java |
 | 3238 | [Find the Number of Winning Players](./3238-find-the-number-of-winning-players/) | Easy | Array, Hash Table, Counting | java |
 | 3310 | [Remove Methods From Project](./3310-remove-methods-from-project/) | Medium | Depth-First Search, Breadth-First Search, Graph Theory | java |
