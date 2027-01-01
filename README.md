@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> **228** problems solved
+> **229** problems solved
 
 ## Topics
 
@@ -10,7 +10,7 @@
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
 - [Binary Indexed Tree](#binary-indexed-tree) (4)
-- [Binary Search](#binary-search) (6)
+- [Binary Search](#binary-search) (7)
 - [Binary Tree](#binary-tree) (4)
 - [Bit Manipulation](#bit-manipulation) (30)
 - [Bitmask](#bitmask) (6)
@@ -41,6 +41,7 @@
 - [Hash Function](#hash-function) (2)
 - [Hash Table](#hash-table) (36)
 - [Heap (Priority Queue)](#heap-priority-queue) (9)
+- [Interactive](#interactive) (1)
 - [Kruskal's Algorithm](#kruskal-s-algorithm) (1)
 - [Linked List](#linked-list) (4)
 - [Manacher](#manacher) (1)
@@ -238,6 +239,7 @@
 
 | # | Title | Difficulty | Language |
 |---|-------|------------|----------|
+| 278 | [First Bad Version](./278-first-bad-version/) | Easy | java |
 | 315 | [Count of Smaller Numbers After Self](./315-count-of-smaller-numbers-after-self/) | Hard | java |
 | 875 | [Koko Eating Bananas](./875-split-array-largest-sum/) | Medium | java |
 | 1044 | [Longest Duplicate Substring](./1044-longest-duplicate-substring/) | Hard | java |
@@ -646,6 +648,12 @@
 | 1464 | [Maximum Product of Two Elements in an Array](./1464-maximum-product-of-two-elements-in-an-array/) | Easy | java |
 | 2402 | [Meeting Rooms III](./2402-meeting-rooms-iii/) | Hard | java |
 | 2642 | [Design Graph With Shortest Path Calculator](./2642-design-graph-with-shortest-path-calculator/) | Hard | java |
+
+## Interactive
+
+| # | Title | Difficulty | Language |
+|---|-------|------------|----------|
+| 278 | [First Bad Version](./278-first-bad-version/) | Easy | java |
 
 ## Kruskal's Algorithm
 
@@ -1185,6 +1193,7 @@
 | 204 | [Count Primes](./204-count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | cpp |
 | 210 | [Course Schedule II](./210-course-schedule-ii/) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort | java |
 | 218 | [The Skyline Problem](./218-the-skyline-problem/) | Hard | Array, Divide and Conquer, Binary Indexed Tree, Segment Tree, Sweep Line, Sorting, Heap (Priority Queue), Ordered Set | java |
+| 278 | [First Bad Version](./278-first-bad-version/) | Easy | Binary Search, Interactive | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream | java |
 | 301 | [Remove Invalid Parentheses](./301-minimum-add-to-make-parentheses-valid/) | Hard | String, Stack, Greedy, Bracket Sequences | java |
 | 315 | [Count of Smaller Numbers After Self](./315-count-of-smaller-numbers-after-self/) | Hard | Array, Binary Search, Divide and Conquer, Binary Indexed Tree, Segment Tree, Merge Sort, Ordered Set, Treap | java |
