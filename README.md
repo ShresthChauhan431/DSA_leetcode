@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **230** problems solved
+> **231** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (93)
+- [Array](#array) (94)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -30,14 +30,14 @@
 - [Divide and Conquer](#divide-and-conquer) (5)
 - [Doubly-Linked List](#doubly-linked-list) (2)
 - [DP on Trees](#dp-on-trees) (2)
-- [Dynamic Programming](#dynamic-programming) (42)
+- [Dynamic Programming](#dynamic-programming) (43)
 - [Enumeration](#enumeration) (8)
 - [Floyd–Warshall Algorithm](#floyd-warshall-algorithm) (2)
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
 - [Game Theory](#game-theory) (4)
 - [Geometry](#geometry) (3)
 - [Graph Theory](#graph-theory) (14)
-- [Greedy](#greedy) (17)
+- [Greedy](#greedy) (18)
 - [Hash Function](#hash-function) (2)
 - [Hash Table](#hash-table) (37)
 - [Heap (Priority Queue)](#heap-priority-queue) (9)
@@ -81,7 +81,7 @@
 - [Topological Sort](#topological-sort) (1)
 - [Treap](#treap) (2)
 - [Tree](#tree) (4)
-- [Two Pointers](#two-pointers) (12)
+- [Two Pointers](#two-pointers) (13)
 - [Union-Find](#union-find) (9)
 - [Z Algorithm](#z-algorithm) (2)
 - [Zero-Sum Game](#zero-sum-game) (1)
@@ -143,6 +143,7 @@
 | 1314 | [Matrix Block Sum](./1314-matrix-block-sum/) | Medium | java |
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](./1334-evaluate-division/) | Medium | java |
 | 1464 | [Maximum Product of Two Elements in an Array](./1464-maximum-product-of-two-elements-in-an-array/) | Easy | java |
+| 1537 | [Get the Maximum Score](./1537-get-the-maximum-score/) | Hard | java |
 | 1563 | [Stone Game V](./1563-stone-game-v/) | Hard | java |
 | 1584 | [Min Cost to Connect All Points](./1584-min-cost-to-connect-all-points/) | Medium | java |
 | 1601 | [Maximum Number of Achievable Transfer Requests](./1601-maximum-number-of-achievable-transfer-requests/) | Hard | java |
@@ -494,6 +495,7 @@
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
 | 1306 | [Jump Game III](./1306-beautiful-arrangement/) | Medium | java |
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](./1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium | java |
+| 1537 | [Get the Maximum Score](./1537-get-the-maximum-score/) | Hard | java |
 | 1563 | [Stone Game V](./1563-stone-game-v/) | Hard | java |
 | 1755 | [Closest Subsequence Sum](./1755-closest-subsequence-sum/) | Hard | java |
 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](./1986-minimum-number-of-work-sessions-to-finish-the-tasks/) | Medium | java |
@@ -579,6 +581,7 @@
 | 678 | [Valid Parenthesis String](./678-valid-parenthesis-string/) | Medium | java |
 | 875 | [Koko Eating Bananas](./875-split-array-largest-sum/) | Medium | java |
 | 1401 | [Circle and Rectangle Overlapping](./1401-maximum-number-of-non-overlapping-substrings/) | Medium | java |
+| 1537 | [Get the Maximum Score](./1537-get-the-maximum-score/) | Hard | java |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](./1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | java |
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](./2472-minimize-xor/) | Hard | java |
 | 2591 | [Distribute Money to Maximum Children](./2591-container-with-most-water/) | Easy | java |
@@ -1070,6 +1073,7 @@
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
 | 838 | [Push Dominoes](./838-push-dominoes/) | Medium | java |
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
+| 1537 | [Get the Maximum Score](./1537-get-the-maximum-score/) | Hard | java |
 | 1755 | [Closest Subsequence Sum](./1755-closest-subsequence-sum/) | Hard | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-partition-array-into-two-arrays-to-minimize-sum-difference/) | Medium | java |
 | 2591 | [Distribute Money to Maximum Children](./2591-container-with-most-water/) | Easy | java |
@@ -1258,6 +1262,7 @@
 | 1401 | [Circle and Rectangle Overlapping](./1401-maximum-number-of-non-overlapping-substrings/) | Medium | Hash Table, String, Greedy, Sorting | java |
 | 1446 | [Consecutive Characters](./1446-consecutive-characters/) | Easy | String | java |
 | 1464 | [Maximum Product of Two Elements in an Array](./1464-maximum-product-of-two-elements-in-an-array/) | Easy | Array, Sorting, Heap (Priority Queue) | java |
+| 1537 | [Get the Maximum Score](./1537-get-the-maximum-score/) | Hard | Array, Two Pointers, Dynamic Programming, Greedy | java |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](./1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | String, Stack, Greedy, Bracket Sequences | java |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](./1541-remove-outermost-parentheses/) | Medium | String, Stack, Bracket Sequences | java |
 | 1563 | [Stone Game V](./1563-stone-game-v/) | Hard | Array, Math, Dynamic Programming, Game Theory | java |
