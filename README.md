@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **232** problems solved
+> **233** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (95)
+- [Array](#array) (96)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -52,7 +52,7 @@
 - [Merge Sort](#merge-sort) (1)
 - [Minimax](#minimax) (1)
 - [Minimum Spanning Tree](#minimum-spanning-tree) (1)
-- [Monotonic Stack](#monotonic-stack) (1)
+- [Monotonic Stack](#monotonic-stack) (2)
 - [Number Theory](#number-theory) (1)
 - [Ordered Set](#ordered-set) (4)
 - [Prefix Sum](#prefix-sum) (11)
@@ -72,7 +72,7 @@
 - [Sliding Window](#sliding-window) (9)
 - [Sorting](#sorting) (26)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
-- [Stack](#stack) (12)
+- [Stack](#stack) (13)
 - [String](#string) (46)
 - [Suffix Array](#suffix-array) (1)
 - [Suffix Automaton](#suffix-automaton) (1)
@@ -164,6 +164,7 @@
 | 2591 | [Distribute Money to Maximum Children](./2591-container-with-most-water/) | Easy | java |
 | 2591 | [Distribute Money to Maximum Children](./2591-trapping-rain-water/) | Easy | java |
 | 2770 | [Maximum Number of Jumps to Reach the Last Index](./2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium | java |
+| 2865 | [Beautiful Towers I](./2865-beautiful-towers-i/) | Medium | java |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](./2897-sum-of-squares-of-special-elements/) | Hard | java |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](./2911-number-of-sub-arrays-with-odd-sum/) | Hard | java |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](./2913-subarrays-distinct-element-sum-of-squares-i/) | Easy | java |
@@ -776,6 +777,7 @@
 | # | Title | Difficulty | Language |
 |---|-------|------------|----------|
 | 2591 | [Distribute Money to Maximum Children](./2591-trapping-rain-water/) | Easy | java |
+| 2865 | [Beautiful Towers I](./2865-beautiful-towers-i/) | Medium | java |
 
 ## Number Theory
 
@@ -969,6 +971,7 @@
 | 1614 | [Maximum Nesting Depth of the Parentheses](./1614-maximum-nesting-depth-of-the-parentheses/) | Easy | java |
 | 2591 | [Distribute Money to Maximum Children](./2591-trapping-rain-water/) | Easy | java |
 | 2645 | [Minimum Additions to Make Valid String](./2645-minimum-additions-to-make-valid-string/) | Medium | java |
+| 2865 | [Beautiful Towers I](./2865-beautiful-towers-i/) | Medium | java |
 
 ## String
 
@@ -1305,6 +1308,7 @@
 | 2642 | [Design Graph With Shortest Path Calculator](./2642-design-graph-with-shortest-path-calculator/) | Hard | Graph Theory, Design, Heap (Priority Queue), Shortest Path | java |
 | 2645 | [Minimum Additions to Make Valid String](./2645-minimum-additions-to-make-valid-string/) | Medium | String, Dynamic Programming, Stack, Greedy | java |
 | 2770 | [Maximum Number of Jumps to Reach the Last Index](./2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium | Array, Dynamic Programming | java |
+| 2865 | [Beautiful Towers I](./2865-beautiful-towers-i/) | Medium | Array, Stack, Monotonic Stack | java |
 | 2894 | [Divisible and Non-divisible Sums Difference](./2894-divisible-and-non-divisible-sums-difference/) | Easy | Math | java |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](./2897-sum-of-squares-of-special-elements/) | Hard | Array, Enumeration | java |
 | 2904 | [Shortest and Lexicographically Smallest Beautiful String](./2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium | String, Sliding Window | java |
