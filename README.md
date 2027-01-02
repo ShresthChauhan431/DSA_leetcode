@@ -1,16 +1,16 @@
 # LeetCode Solutions
 
-> **231** problems solved
+> **232** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (94)
+- [Array](#array) (95)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
 - [Binary Indexed Tree](#binary-indexed-tree) (4)
-- [Binary Search](#binary-search) (8)
+- [Binary Search](#binary-search) (9)
 - [Binary Tree](#binary-tree) (4)
 - [Bit Manipulation](#bit-manipulation) (30)
 - [Bitmask](#bitmask) (6)
@@ -40,13 +40,13 @@
 - [Greedy](#greedy) (18)
 - [Hash Function](#hash-function) (2)
 - [Hash Table](#hash-table) (37)
-- [Heap (Priority Queue)](#heap-priority-queue) (9)
+- [Heap (Priority Queue)](#heap-priority-queue) (10)
 - [Interactive](#interactive) (1)
 - [Kruskal's Algorithm](#kruskal-s-algorithm) (1)
 - [Linked List](#linked-list) (4)
 - [Manacher](#manacher) (1)
 - [Math](#math) (31)
-- [Matrix](#matrix) (11)
+- [Matrix](#matrix) (12)
 - [Meet in the Middle](#meet-in-the-middle) (2)
 - [Memoization](#memoization) (1)
 - [Merge Sort](#merge-sort) (1)
@@ -70,7 +70,7 @@
 - [Sieve Theory](#sieve-theory) (1)
 - [Simulation](#simulation) (5)
 - [Sliding Window](#sliding-window) (9)
-- [Sorting](#sorting) (25)
+- [Sorting](#sorting) (26)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (12)
 - [String](#string) (46)
@@ -117,6 +117,7 @@
 | 218 | [The Skyline Problem](./218-the-skyline-problem/) | Hard | java |
 | 315 | [Count of Smaller Numbers After Self](./315-count-of-smaller-numbers-after-self/) | Hard | java |
 | 377 | [Combination Sum IV](./377-combination-sum-iv/) | Medium | java |
+| 378 | [Kth Smallest Element in a Sorted Matrix](./378-kth-smallest-element-in-a-sorted-matrix/) | Medium | java |
 | 462 | [Minimum Moves to Equal Array Elements II](./462-minimum-moves-to-equal-array-elements/) | Medium | java |
 | 462 | [Minimum Moves to Equal Array Elements II](./462-minimum-moves-to-equal-array-elements-ii/) | Medium | java |
 | 473 | [Matchsticks to Square](./473-matchsticks-to-square/) | Medium | java |
@@ -243,6 +244,7 @@
 |---|-------|------------|----------|
 | 278 | [First Bad Version](./278-first-bad-version/) | Easy | java |
 | 315 | [Count of Smaller Numbers After Self](./315-count-of-smaller-numbers-after-self/) | Hard | java |
+| 378 | [Kth Smallest Element in a Sorted Matrix](./378-kth-smallest-element-in-a-sorted-matrix/) | Medium | java |
 | 875 | [Koko Eating Bananas](./875-split-array-largest-sum/) | Medium | java |
 | 1044 | [Longest Duplicate Substring](./1044-longest-duplicate-substring/) | Hard | java |
 | 1658 | [Minimum Operations to Reduce X to Zero](./1658-minimum-operations-to-reduce-x-to-zero/) | Medium | java |
@@ -650,6 +652,7 @@
 | 218 | [The Skyline Problem](./218-the-skyline-problem/) | Hard | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
 | 355 | [Design Twitter](./355-design-twitter/) | Medium | java |
+| 378 | [Kth Smallest Element in a Sorted Matrix](./378-kth-smallest-element-in-a-sorted-matrix/) | Medium | java |
 | 480 | [Sliding Window Median](./480-sliding-window-median/) | Hard | java |
 | 743 | [Network Delay Time](./743-network-delay-time/) | Medium | java |
 | 787 | [Cheapest Flights Within K Stops](./787-cheapest-flights-within-k-stops/) | Medium | java |
@@ -727,6 +730,7 @@
 | 36 | [Valid Sudoku](./36-valid-sudoku/) | Medium | java |
 | 37 | [Sudoku Solver](./37-sudoku-solver/) | Hard | java |
 | 79 | [Word Search](./79-word-search/) | Medium | java |
+| 378 | [Kth Smallest Element in a Sorted Matrix](./378-kth-smallest-element-in-a-sorted-matrix/) | Medium | java |
 | 835 | [Image Overlap](./835-image-overlap/) | Medium | java |
 | 994 | [Rotting Oranges](./994-as-far-from-land-as-possible/) | Medium | java |
 | 994 | [Rotting Oranges](./994-rotting-oranges/) | Medium | java |
@@ -923,6 +927,7 @@
 | 136 | [Single Number](./136-find-the-difference/) | Easy | java |
 | 218 | [The Skyline Problem](./218-the-skyline-problem/) | Hard | java |
 | 295 | [Find Median from Data Stream](./295-find-median-from-data-stream/) | Hard | java |
+| 378 | [Kth Smallest Element in a Sorted Matrix](./378-kth-smallest-element-in-a-sorted-matrix/) | Medium | java |
 | 462 | [Minimum Moves to Equal Array Elements II](./462-minimum-moves-to-equal-array-elements-ii/) | Medium | java |
 | 628 | [Maximum Product of Three Numbers](./628-maximum-product-of-three-numbers/) | Easy | java |
 | 1048 | [Longest String Chain](./1048-longest-string-chain/) | Medium | java |
@@ -1210,6 +1215,7 @@
 | 315 | [Count of Smaller Numbers After Self](./315-count-of-smaller-numbers-after-self/) | Hard | Array, Binary Search, Divide and Conquer, Binary Indexed Tree, Segment Tree, Merge Sort, Ordered Set, Treap | java |
 | 355 | [Design Twitter](./355-design-twitter/) | Medium | Hash Table, Linked List, Design, Heap (Priority Queue) | java |
 | 377 | [Combination Sum IV](./377-combination-sum-iv/) | Medium | Array, Dynamic Programming | java |
+| 378 | [Kth Smallest Element in a Sorted Matrix](./378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix | java |
 | 398 | [Random Pick Index](./398-random-pick-index/) | Medium | Hash Table, Math, Reservoir Sampling, Randomized | java |
 | 460 | [LFU Cache](./460-lfu-cache/) | Hard | Hash Table, Linked List, Design, Doubly-Linked List | java |
 | 462 | [Minimum Moves to Equal Array Elements II](./462-minimum-moves-to-equal-array-elements/) | Medium | Array, Math | java |
