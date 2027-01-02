@@ -11,7 +11,7 @@ An **alphanumeric**** **string is a string consisting of lowercase English lette
 
  
 
-**Example 1:**
+OriginalJava**Example 1:**
 
 ```
 **Input:** s = "dfa12321afd"
