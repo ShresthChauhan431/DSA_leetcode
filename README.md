@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-> **233** problems solved
+> **234** problems solved
 
 ## Topics
 
 - [Algorithm X](#algorithm-x) (3)
-- [Array](#array) (96)
+- [Array](#array) (97)
 - [Backtracking](#backtracking) (15)
 - [Bellman–Ford Algorithm](#bellman-ford-algorithm) (2)
 - [Biconnected Component](#biconnected-component) (1)
@@ -31,12 +31,12 @@
 - [Doubly-Linked List](#doubly-linked-list) (2)
 - [DP on Trees](#dp-on-trees) (2)
 - [Dynamic Programming](#dynamic-programming) (43)
-- [Enumeration](#enumeration) (8)
+- [Enumeration](#enumeration) (9)
 - [Floyd–Warshall Algorithm](#floyd-warshall-algorithm) (2)
 - [Floyd's Cycle Finding Algorithm](#floyd-s-cycle-finding-algorithm) (1)
 - [Game Theory](#game-theory) (4)
 - [Geometry](#geometry) (3)
-- [Graph Theory](#graph-theory) (14)
+- [Graph Theory](#graph-theory) (15)
 - [Greedy](#greedy) (18)
 - [Hash Function](#hash-function) (2)
 - [Hash Table](#hash-table) (37)
@@ -70,7 +70,7 @@
 - [Sieve Theory](#sieve-theory) (1)
 - [Simulation](#simulation) (5)
 - [Sliding Window](#sliding-window) (9)
-- [Sorting](#sorting) (26)
+- [Sorting](#sorting) (27)
 - [Sqrt Decomposition](#sqrt-decomposition) (1)
 - [Stack](#stack) (13)
 - [String](#string) (46)
@@ -155,6 +155,7 @@
 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](./1986-minimum-number-of-work-sessions-to-finish-the-tasks/) | Medium | java |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/) | Easy | java |
 | 2213 | [Longest Substring of One Repeating Character](./2213-longest-substring-of-one-repeating-character/) | Hard | java |
+| 2242 | [Maximum Score of a Node Sequence](./2242-maximum-score-of-a-node-sequence/) | Hard | java |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](./2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-partition-array-into-two-arrays-to-minimize-sum-difference/) | Medium | java |
 | 2402 | [Meeting Rooms III](./2402-meeting-rooms-iii/) | Hard | java |
@@ -518,6 +519,7 @@
 |---|-------|------------|----------|
 | 204 | [Count Primes](./204-count-primes/) | Medium | cpp |
 | 1601 | [Maximum Number of Achievable Transfer Requests](./1601-maximum-number-of-achievable-transfer-requests/) | Hard | java |
+| 2242 | [Maximum Score of a Node Sequence](./2242-maximum-score-of-a-node-sequence/) | Hard | java |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](./2897-sum-of-squares-of-special-elements/) | Hard | java |
 | 3345 | [Smallest Divisible Digit Product I](./3345-smallest-divisible-digit-product-i/) | Easy | java |
 | 3483 | [Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers/) | Easy | java |
@@ -570,6 +572,7 @@
 | 1584 | [Min Cost to Connect All Points](./1584-min-cost-to-connect-all-points/) | Medium | java |
 | 1584 | [Min Cost to Connect All Points](./1584-redundant-connection/) | Medium | java |
 | 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph/) | Easy | java |
+| 2242 | [Maximum Score of a Node Sequence](./2242-maximum-score-of-a-node-sequence/) | Hard | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium | java |
 | 2642 | [Design Graph With Shortest Path Calculator](./2642-design-graph-with-shortest-path-calculator/) | Hard | java |
 | 3310 | [Remove Methods From Project](./3310-remove-methods-from-project/) | Medium | java |
@@ -937,6 +940,7 @@
 | 1464 | [Maximum Product of Two Elements in an Array](./1464-maximum-product-of-two-elements-in-an-array/) | Easy | java |
 | 1755 | [Closest Subsequence Sum](./1755-closest-subsequence-sum/) | Hard | java |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/) | Easy | java |
+| 2242 | [Maximum Score of a Node Sequence](./2242-maximum-score-of-a-node-sequence/) | Hard | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-partition-array-into-two-arrays-to-minimize-sum-difference/) | Medium | java |
 | 2402 | [Meeting Rooms III](./2402-meeting-rooms-iii/) | Hard | java |
 | 2948 | [Make Lexicographically Smallest Array by Swapping Elements](./2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium | java |
@@ -1290,6 +1294,7 @@
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](./2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Linked List | java |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/) | Easy | Array, Binary Search, Sorting | java |
 | 2213 | [Longest Substring of One Repeating Character](./2213-longest-substring-of-one-repeating-character/) | Hard | Array, String, Segment Tree, Ordered Set | java |
+| 2242 | [Maximum Score of a Node Sequence](./2242-maximum-score-of-a-node-sequence/) | Hard | Array, Graph Theory, Sorting, Enumeration | java |
 | 2265 | [Count Nodes Equal to Average of Subtree](./2265-count-nodes-equal-to-average-of-subtree/) | Medium | Tree, Depth-First Search, Binary Tree | java |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](./2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard | Array, Dynamic Programming, Matrix, Bracket Sequences | java |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](./2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory | java |
